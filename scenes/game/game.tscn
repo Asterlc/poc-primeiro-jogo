@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://ds2etghaakyoa"]
+
+[ext_resource type="PackedScene" uid="uid://54ee1n8x2yvc" path="res://scenes/player/jogador_character_body_2d.tscn" id="1_7h61r"]
+[ext_resource type="Texture2D" uid="uid://dneyggxmk3gne" path="res://assets/piso.png" id="2_0sr1o"]
+
+[node name="Game" type="Node2D"]
+
+[node name="JogadorCharacterBody2D" parent="." instance=ExtResource("1_7h61r")]
+position = Vector2(632, 336)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(640, 360)
+texture = ExtResource("2_0sr1o")

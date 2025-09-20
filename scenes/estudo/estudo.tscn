@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dwrqu21kuu2vm"]
+
+[ext_resource type="Script" uid="uid://ckc8kwm3evvh5" path="res://scenes/estudo/estudo.gd" id="1_dr0pp"]
+
+[node name="Estudo" type="Node2D"]
+script = ExtResource("1_dr0pp")

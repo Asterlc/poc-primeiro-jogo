@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://54ee1n8x2yvc"]
+
+[ext_resource type="Texture2D" uid="uid://o0ny31m51g0o" path="res://assets/mago.png" id="1_oerr3"]
+[ext_resource type="Script" uid="uid://dhj8qlmxqok54" path="res://scenes/player/jogador_character_body_2d.gd" id="1_opeiq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_opeiq"]
+radius = 96.13012
+
+[node name="JogadorCharacterBody2D" type="CharacterBody2D"]
+z_index = 1
+script = ExtResource("1_opeiq")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_oerr3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_opeiq")
